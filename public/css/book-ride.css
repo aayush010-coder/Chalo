@@ -1,0 +1,280 @@
+
+
+/* Main Form Layout */
+.main-container {
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #063970;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.form-section {
+  margin-bottom: 40px;
+}
+
+.form-section h2 {
+  font-size: 1.2rem;
+  color: #063970;
+  margin-bottom: 20px;
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.input-grid + .input-grid {
+  margin-top: 20px; /* You can increase or decrease this value as needed */
+}
+
+
+input {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fefefe;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.2);
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  font-size: 1.1rem;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #084298;
+}
+
+/* Steps Section */
+.steps-section {
+  background: #f4faff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.steps-title {
+  font-size: 2rem;
+  color: #063970;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.steps-wrapper {
+  position: relative;
+  padding-top: 30px;
+}
+
+.steps-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.step-box {
+  background: white;
+  border-radius: 16px;
+  padding: 25px 20px;
+  width: 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.step-box:hover {
+  transform: translateY(-8px);
+}
+
+.step-box img {
+  width: 50px;
+  margin-bottom: 15px;
+}
+
+.step-box h3 {
+  color: #063970;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.step-box p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Scroll Animation */
+.animate-step {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.7s ease-out;
+}
+
+.animate-step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .step-box {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+.arrow-steps-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.arrow-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 180px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.arrow-step:hover {
+  transform: translateY(-5px);
+}
+
+.arrow-step img {
+  width: 50px;
+  margin-bottom: 12px;
+}
+
+.arrow-step h3 {
+  font-size: 1rem;
+  color: #063970;
+  margin-bottom: 6px;
+}
+
+.arrow-step p {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #0d6efd;
+  margin: 0 10px;
+}
+
+/* Animate on scroll */
+.animate-step {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.7s ease-out;
+}
+.animate-step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .arrow-steps-wrapper {
+    flex-direction: column;
+  }
+  .arrow {
+    transform: rotate(90deg);
+  }
+}
+
+.rides-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.rides-table th, .rides-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.rides-table th {
+  background-color: #f1f1f1;
+  color: #003566;
+}
+
+
+.success-message {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  padding: 12px 16px;
+  border-left: 5px solid #0f5132;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  color: #842029;
+  padding: 12px 16px;
+  border-left: 5px solid #842029;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-weight: 500;
+  text-align: center;
+}
+
+
+.rides-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.rides-table th, .rides-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+button.cancel {
+  transition: background 0.3s ease;
+}
+button.cancel:hover {
+  background-color: #c9302c;
+}

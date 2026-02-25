@@ -1,0 +1,120 @@
+
+
+/* Wrapper */
+.contact-wrapper {
+  padding: 60px 20px;
+  background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+  display: flex;
+  justify-content: center;
+}
+
+/* Contact Card */
+.contact-card {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Left Info Panel */
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+  padding: 40px;
+  background: #1e88e5;
+  color: #fff;
+}
+.contact-info h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.contact-info p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.info-box p {
+  margin: 8px 0;
+}
+.contact-img {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+}
+
+/* Right Form Section */
+.contact-form-section {
+  flex: 1.5;
+  min-width: 300px;
+  padding: 40px;
+}
+.contact-form-section h3 {
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #1e88e5;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 20px;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #1e88e5;
+  outline: none;
+}
+.contact-form button {
+  padding: 14px;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.contact-form button:hover {
+  background-color: #1565c0;
+}
+
+/* Google Map Section */
+.map-section {
+  padding: 40px 20px;
+  background-color: #f1f1f1;
+  text-align: center;
+}
+.map-section h3 {
+  font-size: 24px;
+  color: #1e88e5;
+  margin-bottom: 20px;
+}
+.map-container {
+  max-width: 1000px;
+  margin: auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-card {
+    flex-direction: column;
+  }
+  .contact-info,
+  .contact-form-section {
+    padding: 30px 20px;
+  }
+}

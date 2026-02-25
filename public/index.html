@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chalo</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- SwiperJS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo 2.png" alt="Chalo Logo" />
+    </div>
+
+    <div class="nav-center">
+      <nav>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Routes</a></li>
+          <li><a href="#">Our process</a></li>
+          <li><a href="#">Benefits</a></li>
+          <li><a href="#">Safety</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="role-dropdown">
+      <button class="login-signup-btn">
+        <i class="fa-solid fa-chevron-down"></i> Login/Signup
+      </button>
+      <div class="dropdown-content">
+        <a href="#">As a driver</a>
+        <a href="#">As a passenger</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Ride Section -->
+  <section class="search-ride" id="searchRide">
+    <div class="ride-form-creative" data-aos="zoom-in">
+      <h2>Find a Ride, Share the Journey</h2>
+      <p class="subtitle">Book affordable, real-time intercity travel</p>
+      <form class="search-form">
+        <div class="input-group">
+          <i class="fas fa-map-marker-alt"></i>
+          <input type="text" placeholder="From">
+        </div>
+        <div class="input-group">
+          <i class="fas fa-map-pin"></i>
+          <input type="text" placeholder="To">
+        </div>
+        <div class="input-group">
+          <i class="fas fa-calendar-alt"></i>
+          <input type="date">
+        </div>
+        <div class="input-group">
+          <i class="fas fa-clock"></i>
+          <input type="time">
+        </div>
+        <div class="search-btn-wrapper">
+          <button type="submit">🔍 Search</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- AOS scroll animation -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+  <!-- Font Awesome CDN for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+  <!-- Top Routes -->
+  <section class="top-routes">
+    <div class="top-routes-header">
+      <h2 class="section-title">Top Routes</h2>
+    </div>
+
+    <div class="content-grid">
+      <div class="info-card">
+        <img src="image/pln-adj.jpg" alt="Palanpur to Adalaj" class="route-image">
+        <h3 class="badge">Palanpur → Adalaj</h3>
+        <p>Approx. 120 km · 2.5h by road</p>
+      </div>
+
+      <div class="info-card">
+        <img src="image/ahm-raj.jpg" alt="Ahmedabad to Rajkot" class="route-image">
+        <h3 class="badge">Iskon(Ahmedabad) → Rajkot</h3>
+        <p>Approx. 210 km · 3.5h by road</p>
+      </div>
+
+      <div class="info-card">
+        <img src="image/ahm-bar.jpg" alt="Ahmedabad to Baroda" class="route-image">
+        <h3 class="badge">Ahmedabad → Baroda</h3>
+        <p>Approx. 110 km · 2h by road</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Book Ride Section -->
+  <section class="ride-section" data-aos="fade-up">
+    <div class="ride-left">
+      <h2>
+        Book Your Ride<br>
+        Save Your <span id="typed-text">Time</span>
+      </h2>
+      <p>Experience <strong>comfort, safety</strong>, and <strong>speed</strong> with our trusted ride partners.</p>
+
+      <button class="ride-btn">
+        <i class="fa-solid fa-car-side"></i> Book a ride
+      </button>
+
+    </div>
+
+    <div class="ride-right">
+      <div class="ride-image-wrapper">
+        <img src="image/ride-share.png" alt="Ride Share" />
+        <div class="floating-card">
+          <i class="fa-solid fa-shield-halved pulse-icon"></i>
+          <div>
+            <strong>Verified Drivers</strong>
+            <p>Trusted · Rated · Background Checked</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!--Provide ride section-->
+  <!-- Provide a Ride Section -->
+  <section class="ride-section1" data-aos="fade-up">
+    <div class="ride-left1">
+      <div class="ride-image-wrapper1">
+        <img src="image/publish-ride.jpg" alt="Provide Ride">
+        <div class="floating-card">
+          <i class="fa-solid fa-money-bill-trend-up pulse-icon"></i>
+          <div>
+            <strong>Earn On Your Terms</strong>
+            <p>Flexible, fair & fully in your control</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ride-right1">
+      <h2>
+        Provide a Ride <br>
+        Earn the <span class="highlight1">Fare</span>
+      </h2>
+      <p>
+        Join our portal, offer safe and comfortable rides, and earn on your own schedule with full control.
+      </p>
+      <button class="ride-btn1">
+        <i class="fa-solid fa-bullhorn"></i> Publish a ride
+      </button>
+    </div>
+  </section>
+
+
+
+  <!--How it works ?-->
+
+  <section class="how-it-works">
+    <div class="how-it works-header">
+      <h2 class="section-title">How it works</h2>
+    </div>
+    <div class="tab-buttons">
+      <button class="tab-btn active" onclick="showTab('passenger')">For Passenger</button>
+      <button class="tab-btn" onclick="showTab('driver')">For Driver</button>
+    </div>
+    <div class="how-it-works-content">
+      <div id="passenger-content" class="passenger-section hidden">
+        <div class="passenger-text">
+          <h2>Ride Booking Steps for Passenger</h2>
+          <ul>
+            <li><strong>Register as a passenger:</strong> Login or sign up to your account.</li>
+            <li><strong>Search a ride:</strong> Enter your departure and arrival locations.</li>
+            <li><strong>Book a ride:</strong> Choose the ride that suits your time and budget.</li>
+            <li><strong>Get approval:</strong> Wait for confirmation via message or email with travel details.</li>
+          </ul>
+        </div>
+
+        <div class="passenger-video">
+          <video controls poster="images/passenger-thumbnail.jpg">
+            <source src="supreme.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      <div id="driver-content" class="driver-section hidden">
+        <div class="driver-text">
+          <h2>Ride Publishing Steps for Driver</h2>
+          <ul>
+            <li><strong>Register as a driver:</strong> Login or sign up to your account.</li>
+            <li><strong>Publish a ride:</strong> Enter your route, date, and time to offer a ride.</li>
+            <li><strong>Accept ride requests:</strong> Approve passenger requests and confirm the trip.</li>
+          </ul>
+        </div>
+
+        <div class="driver-video">
+          <video controls poster="images/driver-thumbnail.jpg">
+            <source src="supreme.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </div>
+
+
+  </section>
+
+  <!--Reviews-->
+
+  <section class="reviews">
+    <h3><i class="fa-solid fa-users"></i> Reviews of users</h3>
+    <div class="swiper-container-wrapper">
+      <div class="swiper myReviewSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="review-card">
+              <img class="photo" src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+              <div class="name">Amit</div>
+              <div class="review">"Great experience! Safe and on time."</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <img class="photo" src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+              <div class="name">Priya</div>
+              <div class="review">"Very comfortable ride, highly recommend."</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <img class="photo" src="https://randomuser.me/api/portraits/men/54.jpg" alt="User">
+              <div class="name">Rahul</div>
+              <div class="review">"Driver was friendly and helpful."</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <img class="photo" src="https://randomuser.me/api/portraits/men/75.jpg" alt="User">
+              <div class="name">Nikhil</div>
+              <div class="review">"Affordable and reliable – highly impressed."</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <img class="photo" src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+              <div class="name">Sneha</div>
+              <div class="review">"Driver was polite and ride was smooth."</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--FAQs-->
+  <section class="faq-section">
+    <h3><i class="fa-solid fa-question-circle"></i> FAQs</h3>
+
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I book a ride?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>To book a ride, simply enter your destination, choose a ride, and confirm the booking. You will receive
+            driver details and tracking info.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is my payment secure?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, we use industry-standard encryption and secure payment gateways to ensure your payment and personal
+            information are safe.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can I cancel my booking?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>You can cancel your booking within the allowed time frame without any charge. Late cancellations may incur
+            a small fee.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          What if the driver doesn't show up?
+          <span class="faq-icon">+</span>
+        </button>
+
+        <div class="faq-answer">
+          <p>We ensure backup options and instant support in such cases. You can rebook or contact support for a quick
+            resolution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Trust&Safety-->
+
+  <section class="trust-safety">
+    <h3><i class="fa-solid fa-shield-halved"></i> Trust & Safety</h3>
+    <div class="safety-grid">
+
+      <div class="safety-card">
+        <div class="safety-icon">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <h4>For Passengers</h4>
+        <p>100% verified drivers, vehicle & document checks, background verification, and rated by passengers.</p>
+      </div>
+
+      <div class="safety-card">
+        <div class="safety-icon">
+          <i class="fa-solid fa-id-card-clip"></i>
+        </div>
+        <h4>For Drivers</h4>
+        <p>100% verified passengers, ID and document checked, feedback system, and rated by drivers.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!--Benefits of ride share-->
+  <section class="benefits-section">
+    <h3><i class="fa-solid fa-hand-holding-heart"></i> Benefits of Sharing Rides</h3>
+    <div class="benefits-grid">
+
+      <div class="benefit-card">
+        <div class="icon-container eco">
+          <i class="fa-solid fa-leaf"></i>
+        </div>
+        <h4>Eco-friendly</h4>
+        <p>Reduce carbon footprint and contribute to a cleaner environment.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="icon-container money">
+          <i class="fa-solid fa-wallet"></i>
+        </div>
+        <h4>Save Money</h4>
+        <p>Split travel costs and make commuting more affordable.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="icon-container social">
+          <i class="fa-solid fa-users"></i>
+        </div>
+        <h4>Meet New People</h4>
+        <p>Make connections, travel with others, and enjoy the journey.</p>
+      </div>
+
+      <div class="benefit-card">
+        <div class="icon-container time">
+          <i class="fa-solid fa-clock"></i>
+        </div>
+        <h4>Flexible Timings</h4>
+        <p>Choose rides that match your schedule for convenience and comfort.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- footer-->
+  <footer class="footer">
+    <!-- Logo & Mission -->
+    <div class="footer-container">
+      <div class="footer-col logo-col">
+        <img src="logo 2.png" class="footer-logo" alt="Chalo logo" />
+        <!-- <hr class="logo-line" /> -->
+        <p class="footer-objective">
+          A real-time ride-sharing platform that connects intercity drivers with passengers,
+          making travel more affordable, eco-friendly, and efficient.
+        </p>
+      </div>
+
+      <!-- Location Links -->
+      <div class="footer-col links-col">
+        <h4>Available at</h4>
+        <ul>
+          <li><a href="#">Gujarat</a></li>
+          <li><a href="#">Delhi</a></li>
+          <li><a href="#">Maharashtra</a></li>
+          <li><a href="#">Madhya Pradesh</a></li>
+          <li><a href="#">Goa</a></li>
+          <li><a href="#">Uttar Pradesh</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media & Follower Count -->
+      <div class="footer-col social-follow-col">
+        <h4>Follow Us</h4>
+        <div class=" footer-col footer-social-icons">
+          <a href="#"><i class="fab fa-facebook-f" aria-label="Facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter" aria-label="Twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in" aria-label="LinkedIn"></i></a>
+          <a href="#"><i class="fab fa-youtube" aria-label="YouTube"></i></a>
+          <a href="#"><i class="fab fa-instagram" aria-label="Instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp" aria-label="WhatsApp"></i></a>
+        </div>
+        <div class="follower-count">
+          <strong>1.0M</strong>
+          <span>Verified users</span>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col contact-col">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:chalo@gmail.com">chalo@gmail.com</a></p>
+        <p><i class="fas fa-phone-alt"></i> +91-1234567890</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bottom copyright bar -->
+  <div class="footer-bottom-bar">
+    <p>&copy; All rights are reserved by <a href="#">Chalo.com</a></p>
+  </div>
+
+
+  <script src="js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+</body>
+
+</html>

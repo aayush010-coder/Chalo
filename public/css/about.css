@@ -1,0 +1,359 @@
+.about-hero {
+  background-image: url('/image/traffic1.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 513px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.about-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+.about-hero .overlay {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  animation: fadeIn 1s ease-out;
+}
+
+.about-hero h1 {
+  font-size: 60px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.about-hero .our {
+  display: block;
+  color: #007bff;
+}
+
+.about-hero .mission {
+  display: block;
+  color: #ffffff;
+  letter-spacing: 10px;
+}
+
+.handwritten {
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid rgba(255,255,255,0.6);
+  width: 0;
+  margin: 0 auto 30px;
+  animation: typing 5s steps(60, end) 1 forwards, blink 0.7s step-end infinite;
+}
+
+.mission-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: linear-gradient(45deg, #007bff, #007bff);
+  color: #000;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 15px rgba(0, 255, 163, 0.4);
+}
+
+.mission-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 25px rgba(0, 255, 163, 0.6);
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 38px;
+  }
+  .handwritten {
+    font-size: 20px;
+  }
+  .mission-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+
+
+
+
+/* Champions of Our Journey Section */
+/* Success Champions Section */
+.success-champions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 60px;
+  background: #fffdf2;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.success-left {
+  flex: 1 1 45%;
+  position: relative;
+  z-index: 1;
+}
+
+.success-left h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+}
+
+.success-left .underline {
+  width: 50px;
+  height: 3px;
+  background: #007bff;
+  margin: 16px 0;
+}
+
+.success-left p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.success-right {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.success-card {
+  text-align: center;
+}
+
+.success-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 4px solid #007bff;
+  padding: 4px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.success-card h4 {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111;
+}
+
+.success-card span {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .success-champions {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .success-left, .success-right {
+    flex: 1 1 100%;
+  }
+
+  .success-right {
+    justify-content: center;
+  }
+}
+
+/* Impact Section */
+.impact-section {
+  background: #f9f9f9;
+  padding: 80px 30px;
+  text-align: center;
+  position: relative;
+}
+
+.impact-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.impact-section h2 {
+  font-size: 34px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.impact-intro {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.impact-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.impact-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px 20px;
+  width: 300px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: 0.3s ease-in-out;
+  cursor: default;
+}
+
+.impact-card:hover {
+  transform: translateY(-10px);
+}
+
+.impact-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.impact-card h3 {
+  font-size: 20px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.impact-card p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .impact-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .impact-card {
+    width: 90%;
+  }
+}
+
+/* how platform is important */
+.about-benefits {
+  background: #f4f8fc;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.section-title {
+  font-size: 42px;
+  margin-bottom: 60px;
+  color: #2c3e50;
+  font-weight: bold;
+  position: relative;
+}
+
+.benefit-cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  max-width: 480px;
+  flex: 1 1 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 28px;
+  margin-bottom: 18px;
+  color: #007BFF;
+}
+
+.driver-card h3 {
+  color: #28A745; /* Green for Drivers */
+}
+
+.card p {
+  font-size: 17px;
+  color: #555;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .benefit-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 100%;
+  }
+}
